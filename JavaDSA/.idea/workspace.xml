@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="915b1647-26a3-4b1a-8fd0-20726790cf75" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../AdvanceAlgorithmQuera/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AdvanceAlgorithmQuera/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AdvanceAlgorithmQuera/.idea/aws.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AdvanceAlgorithmQuera/.idea/easycode.ignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AdvanceAlgorithmQuera/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AdvanceAlgorithmQuera/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AdvanceAlgorithmQuera/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AdvanceAlgorithmQuera/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AdvanceAlgorithmQuera/src/main/java/org/example/chapter1/question8/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AdvanceAlgorithmQuera/src/main/java/org/example/chapter3/question5/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../AdvanceAlgorithmQuera/src/main/java/org/example/chapter3/question7/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/vcs.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="39jciZtnUUKlC2G9dqPtMrKX2mc" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/parsaeftekharmanesh/Desktop/Work/Other/Java-DSA/JavaDSA",
+    "onboarding.tips.debug.path": "/Users/parsaeftekharmanesh/Desktop/Work/Other/Java-DSA/JavaDSA/src/main/java/org/example/Main.java",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.138" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="915b1647-26a3-4b1a-8fd0-20726790cf75" name="Changes" comment="" />
+      <created>1771213052055</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1771213052055</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/example/Main.java</url>
+          <line>6</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
